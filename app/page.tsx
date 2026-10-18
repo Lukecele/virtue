@@ -235,6 +235,24 @@ export default function Home() {
 
           <div className="nav-actions-desktop" style={{ display: "flex", alignItems: "center", gap: "12px" }}>
             <a 
+              href="https://github.com/Lukecele/virtue" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="nav-btn"
+              style={{
+                background: "rgba(255, 215, 0, 0.12)",
+                border: "1px solid rgba(255, 215, 0, 0.35)",
+                color: "#ffd700",
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "6px",
+                fontWeight: 600,
+                textDecoration: "none"
+              }}
+            >
+              ⭐ Star on GitHub
+            </a>
+            <a 
               href={launchpadUrl} 
               target="_blank" 
               rel="noopener noreferrer" 
@@ -267,6 +285,22 @@ export default function Home() {
             <a href="#calculator" className="mobile-nav-link" onClick={() => setMobileMenuOpen(false)}>Reflection Calc</a>
             <a href="#booth" className="mobile-nav-link" onClick={() => setMobileMenuOpen(false)}>Forgiveness Booth</a>
             
+            <a 
+              href="https://github.com/Lukecele/virtue" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="nav-btn"
+              style={{
+                background: "rgba(255, 215, 0, 0.15)",
+                border: "1px solid rgba(255, 215, 0, 0.4)",
+                color: "#ffd700",
+                textAlign: "center",
+                display: "block",
+                marginBottom: "8px"
+              }}
+            >
+              ⭐ Star on GitHub
+            </a>
             <a 
               href={launchpadUrl} 
               target="_blank" 
