@@ -18,9 +18,9 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const title = "Virtue | Rule-based conversations & crypto calculations";
+const title = "Virtue | Deterministic Rule-Based Conversational NLP Chatbot";
 const description =
-  "Rule-based conversational engine and crypto calculator with live market data. Built by Luca Celebrano (@Lukecele).";
+  "Open-source, zero-LLM rule-based conversational NLP engine and crypto-confession chatbot with live Binance & CoinGecko market lookups. Built by Luca Celebrano (@Lukecele).";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://virtue-ecru.vercel.app"),
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
       url: "/social-card.png",
       width: 1280,
       height: 640,
-      alt: "Virtue — Rule-based conversations & crypto calculations, by Lukecele",
+      alt: "Virtue — Deterministic Rule-Based Conversational NLP Chatbot, by Lukecele",
     }],
   },
   twitter: {
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     description,
     images: [{
       url: "/social-card.png",
-      alt: "Virtue — Rule-based conversations & crypto calculations, by Lukecele",
+      alt: "Virtue — Deterministic Rule-Based Conversational NLP Chatbot, by Lukecele",
     }],
   },
 };

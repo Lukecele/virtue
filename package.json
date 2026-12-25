@@ -8,7 +8,7 @@
     "url": "https://github.com/Lukecele/virtue.git"
   },
   "scripts": {
-    "dev": "node -e \"console.log('\\x1b[35m\\n⚡ Virtue | Rule-Based Conversational Engine & Crypto Calculator\\x1b[0m\\x1b[33m\\n⭐ Support on GitHub: https://github.com/Lukecele/virtue\\x1b[0m\\n')\" && next dev",
+    "dev": "node -e \"console.log('\\x1b[35m\\n⚡ Virtue | Deterministic Rule-Based Conversational NLP Chatbot\\x1b[0m\\x1b[33m\\n⭐ Support on GitHub: https://github.com/Lukecele/virtue\\x1b[0m\\n')\" && next dev",
     "build": "next build",
     "test": "node --test tests/*.test.mjs",
     "start": "next start",
@@ -27,6 +27,6 @@
     "eslint-config-next": "16.3.0",
     "typescript": "^5"
   },
-  "description": "Rule-based conversational engine and crypto calculator with live market data.",
+  "description": "Open-source deterministic rule-based conversational NLP chatbot with live Binance & CoinGecko market lookups.",
   "homepage": "https://virtue-ecru.vercel.app"
 }
